@@ -9,6 +9,10 @@ public enum HorseBreed {
     ANDALUSIAN("Андалузская", "andalusian"),
     AKHAL_TEKE("Ахалтекинская", "akhal_teke"),
     THOROUGHBRED("Чистокровная верховая", "thoroughbred"),
+    APPALOOSA("Аппалуза", "appaloosa"),
+    QUARTER_HORSE("Квотерхорс", "quarter_horse"),
+    CLYDESDALE("Клейдесдаль", "clydesdale"),
+    HAFLINGER("Хафлингер", "haflinger"),
     MIXED("Помесь", "mixed");
 
     private final String russianName;
@@ -19,13 +23,8 @@ public enum HorseBreed {
         this.id = id;
     }
 
-    public String russianName() {
-        return russianName;
-    }
-
-    public String id() {
-        return id;
-    }
+    public String russianName() { return russianName; }
+    public String id() { return id; }
 
     public static HorseBreed byId(String id) {
         for (HorseBreed breed : values()) {
@@ -36,8 +35,9 @@ public enum HorseBreed {
 
     public static HorseBreed random() {
         HorseBreed[] pool = {
-                FRIESIAN, SHIRE, ARABIAN, MUSTANG,
-                ANDALUSIAN, AKHAL_TEKE, THOROUGHBRED
+                FRIESIAN, SHIRE, ARABIAN, MUSTANG, ANDALUSIAN,
+                AKHAL_TEKE, THOROUGHBRED, APPALOOSA, QUARTER_HORSE,
+                CLYDESDALE, HAFLINGER
         };
         return pool[(int) (Math.random() * pool.length)];
     }
