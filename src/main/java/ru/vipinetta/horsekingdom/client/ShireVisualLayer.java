@@ -47,7 +47,7 @@ public final class ShireVisualLayer {
     @SuppressWarnings({"rawtypes", "unchecked"})
     public static void attachLayer(EntityRenderersEvent.AddLayers event) {
         if (event.getRenderer(net.minecraft.world.entity.EntityType.HORSE) instanceof HorseRenderer renderer) {
-            renderer.addLayer(new ShireLayer(renderer, event.getContext().getModelSet().bakeLayer(LAYER)));
+            renderer.addLayer(new ShireLayer(renderer, event.getEntityModels().bakeLayer(LAYER)));
         }
     }
 
