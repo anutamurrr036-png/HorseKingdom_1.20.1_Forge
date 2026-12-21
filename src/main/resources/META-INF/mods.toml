@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="horsekingdom"
+version="${mod_version}"
+displayName="Horse Kingdom"
+authors="Vipinetta"
+description='''Horse breeds, breeding and inherited genetics.'''
+
+[[dependencies.horsekingdom]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.horsekingdom]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
