@@ -30,13 +30,15 @@ public final class HorseEvents {
         if (!event.getItemStack().is(ModItems.GENETICS_JOURNAL.get())) return;
 
         HorseGenes genes = HorseGenes.get(horse);
-        String report = "§6Horse Kingdom\n"
+        String report = "§6§lHORSE KINGDOM §7| Племенная книга\n"
                 + "§fПорода: §e" + genes.breed.russianName() + "\n"
-                + "§fЧистота: §e" + percent(genes.purity) + "%\n"
-                + "§fСкорость: §e" + percent(genes.speed) + "/100\n"
-                + "§fВыносливость: §e" + percent(genes.stamina) + "/100\n"
-                + "§fСила: §e" + percent(genes.strength) + "/100\n"
-                + "§fПрыжок: §e" + percent(genes.jump) + "/100\n"
+                + "§fЧистота породы: §d" + percent(genes.purity) + "%\n"
+                + "§fСкорость: §b" + percent(genes.speed) + "/100\n"
+                + "§fВыносливость: §b" + percent(genes.stamina) + "/100\n"
+                + "§fСила: §b" + percent(genes.strength) + "/100\n"
+                + "§fПрыжок: §b" + percent(genes.jump) + "/100\n"
+                + "§fТемперамент: §b" + percent(genes.temperament) + "/100\n"
+                + "§fПлодовитость: §b" + percent(genes.fertility) + "/100\n"
                 + "§fГен окраса: §e" + (genes.coatGene + 1);
 
         event.getEntity().displayClientMessage(Component.literal(report), false);
